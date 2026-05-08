@@ -1,0 +1,84 @@
+h1{
+    text-align: center;
+background-color:chartreuse;
+text-transform: uppercase;
+}
+
+body{
+background-color: rgb(228, 100, 100);
+}
+
+img{
+    width: 600px;
+    margin: 152px;
+    border: 12px solid yellow;
+}
+
+.four-image{
+    border-bottom: 12px solid aqua;
+    border-top: 7px dotted blue;
+    border-left: 10px double orange;
+    border-right: 10px dashed black;
+}
+
+.two-image{
+    border-top-left-radius: 150px;
+}
+
+ul{
+    color:blue;
+}
+
+.underlined{
+    text-decoration: underline;
+}
+
+.color-list{
+color:black;
+list-style:circle;
+}
+
+.color{
+    color: rgb(83, 35, 128);
+    background-color: rgb(202, 183, 183);
+}
+.list-of-colors{
+    color: red;
+}
+span{
+    color:orange;
+    font-weight: bold;
+    
+}
+.border-text{
+    border-top:12px solid rgb(49, 37, 37);
+    border-left:8px double red;
+    border-right: 8px dashed rgb(75, 50, 75);
+    border-bottom: 11px dotted white;
+}
+.x{
+    background-color: rgb(46, 139, 108);
+    color: rgb(209, 217, 224);
+    border-bottom-left-radius: 117px;
+    border-bottom-right-radius: 117px;
+    border-bottom: 8px solid rgb(26, 110, 26);
+}
+.text{
+    color: rgb(100, 38, 158);
+    
+}
+.img{
+    width: 400px;
+    margin: 0px;
+    border: 9px solid rgb(182, 36, 182);
+    vertical-align: middle;
+}
+
+
+.last-item{
+    color: red;
+    background-color: rgb(117, 48, 180);
+}
+ol{
+    list-style-position: inside;
+}
